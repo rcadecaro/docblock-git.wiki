@@ -6,6 +6,7 @@ Via de regra você só precisará fazer uma vez; as configurações serão manti
 A primeira coisa que você deve fazer quando instalar o Git é definir o seu nome de usuário e endereço de e-mail. Isso é importante porque todos os commits no Git utilizam essas informações, e está imutavelmente anexado nos commits que você realiza:
 
 `$ git config --global user.name "Renato Cadecaro"`
+
 `$ git config --global user.email <user-email>`
 
 ### Verificando Suas Configurações
