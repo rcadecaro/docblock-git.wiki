@@ -9,6 +9,12 @@ A primeira coisa que você deve fazer quando instalar o Git é definir o seu nom
 
 `$ git config --global user.email <user-email>`
 
+Em alguns casos é necessário colocar essas configurações de forma local, ou seja, por projeto:
+
+`$ git config --local user.name "Renato Cadecaro"`
+
+`$ git config --local user.email <user-email>`
+
 ### Verificando Suas Configurações
 Caso você queira verificar suas configurações, você pode utilizar o comando git config --list para listar todas as configurações que o Git encontrar naquele momento:
 
